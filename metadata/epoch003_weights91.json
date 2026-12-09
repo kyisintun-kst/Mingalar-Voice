@@ -1,0 +1,9 @@
+{
+  "file": "epoch003_weights91.pt",
+  "sha256": "d59168a92bdad2640ac7c71ff8d9341302ab11a96d0c7a12868babf7f2fbe5f3",
+  "identity": "30860b5c00c883e34a33d3365e14d57395c0fc764768b952e68e0d97e0a4cc90",
+  "epoch": 3,
+  "updates": 73563,
+  "continuation_identity": "4499170f421df75250a637a0f237bd262e5d323519071b6cf727ef9961b3eadc",
+  "parent_sha256": "48c1c762f1f5505d78338c815dad707111eb290b2bf5124a886721e9c84b5030"
+}
