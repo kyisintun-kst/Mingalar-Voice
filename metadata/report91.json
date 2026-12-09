@@ -1,0 +1,19 @@
+{
+  "cursor": 2426,
+  "updates": 73563,
+  "seen": 11377,
+  "seconds": 5522.428498897716,
+  "loss_sum": 2911.3399091083556,
+  "fallbacks": 0,
+  "epoch": 3,
+  "mean_train_loss": 0.25589697715639936,
+  "training_minutes": 92.0404749816286,
+  "hardware": {
+    "gpu": "NVIDIA A100-SXM4-40GB",
+    "torch": "2.8.0+cu128",
+    "bf16": true,
+    "network_precision": "bf16"
+  },
+  "optimizer_preserved": true,
+  "plan_sha256": "b26721dad8c391e5773203cd3d919ef93b40334a3a7ce597e4cf238162485308"
+}
