@@ -1,0 +1,13 @@
+{
+  "model": "Mingalar-Voice",
+  "checkpoint": "epoch003_weights91.pt",
+  "bytes": 422196407,
+  "sha256": "d59168a92bdad2640ac7c71ff8d9341302ab11a96d0c7a12868babf7f2fbe5f3",
+  "epoch": 3,
+  "updates": 73563,
+  "trained_parameter_tensors": 515,
+  "base_model": "LeeSangHoon/WaveGen",
+  "base_revision": "c52541d46b10e35053c58109180627aef436a123",
+  "upstream_code_revision": "4792a094afdb8135fb6cf9e6e9261e0b0c417be8",
+  "checkpoint_type": "trainable parameter snapshot, not a complete standalone model"
+}
