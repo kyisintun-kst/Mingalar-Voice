@@ -1,0 +1,14 @@
+{
+  "paths": {
+    "WaveGen_VSpec/model_1400000.safetensors": "/content/wavegen86_work/audiobook_full_plus20pct_replay_epoch2_86_v1/native/pretrained/WaveGen_VSpec/model_1400000.safetensors",
+    "WaveGen_VSpec/WaveGen_VSpec.yaml": "/content/wavegen86_work/audiobook_full_plus20pct_replay_epoch2_86_v1/native/pretrained/WaveGen_VSpec/WaveGen_VSpec.yaml",
+    "WaveGen_VSpec/vocab.txt": "/content/wavegen86_work/audiobook_full_plus20pct_replay_epoch2_86_v1/native/pretrained/WaveGen_VSpec/vocab.txt"
+  },
+  "hashes": {
+    "WaveGen_VSpec/model_1400000.safetensors": "98bd63f4c43522be792377c176fd2e95e591ec5dce69091b489f49559bad15b9",
+    "WaveGen_VSpec/WaveGen_VSpec.yaml": "412482d5b6a0ac39085bbdab5b4cd1919588c2a53a0ae4e61b2e7d508735e0d2",
+    "WaveGen_VSpec/vocab.txt": "836aabf4c2306d215ce4331524d216e29ccecbc9588c75c73d9b3e77439c2692"
+  },
+  "requested_revision": "c52541d46b10e35053c58109180627aef436a123",
+  "provenance": "pinned_hub_revision"
+}
